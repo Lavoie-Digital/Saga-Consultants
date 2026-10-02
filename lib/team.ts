@@ -170,10 +170,10 @@ export const team: Member[] = [
     photo: "/team/aatu.webp",
   },
   {
-    firstName: "Jaiia",
+    firstName: "Jahia",
     role: "Directrice adjointe aux os-pérations",
     group: "Mascottes",
-    photo: "/team/jaiia.webp",
+    photo: "/team/jahia.webp",
   },
 ];
 
