@@ -126,6 +126,14 @@ export default function SiteFooter() {
             >
               Espace privé
             </Link>
+            <a
+              href="https://lavoiedigital.ca"
+              target="_blank"
+              rel="noopener"
+              className="text-powder/50 transition-colors hover:text-cream"
+            >
+              Création de Lavoie Digital
+            </a>
           </div>
         </div>
       </div>
