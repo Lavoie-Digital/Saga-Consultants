@@ -28,8 +28,7 @@ export type Group = (typeof teamGroups)[number];
 /* Source : « Titres employés.xlsx » (2026-09-07).
    L'ordre de ce tableau n'est pas celui de l'affichage : voir `displayTeam`.
    À VALIDER : « CPI » est laissé tel quel (candidat·e à la profession
-   d'ingénieur). Simon Gravel et Sacha Tremblay (ajoutés 2026-12-18) :
-   titres pas encore fournis, la vignette n'affiche que le nom. */
+   d'ingénieur). Simon Gravel et Sacha Tremblay ajoutés le 2026-12-18. */
 export const team: Member[] = [
   {
     firstName: "Marc-Olivier",
@@ -157,13 +156,15 @@ export const team: Member[] = [
   {
     firstName: "Simon",
     lastName: "Gravel",
-    /* Deux Simon, et pas de titre pour les distinguer : nom au complet. */
-    displayName: "Simon Gravel",
+    role: "Ingénieur",
+    group: "Ingénierie",
     photo: "/team/simon-gravel.webp",
   },
   {
     firstName: "Sacha",
     lastName: "Tremblay",
+    role: "CPI",
+    group: "Ingénierie",
     photo: "/team/sacha-tremblay.webp",
   },
 
