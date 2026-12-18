@@ -7,9 +7,10 @@ export type Member = {
    * de bureau, d'où son nom au complet.
    */
   displayName?: string;
-  /** Titre exact fourni par SAGA. */
-  role: string;
-  group: Group;
+  /** Titre exact fourni par SAGA. Absent = titre pas encore connu. */
+  role?: string;
+  /** Absent tant que le titre n'est pas connu. */
+  group?: Group;
   /** Portrait dans /public/team/. Absent = vignette à initiales. */
   photo?: string;
 };
@@ -27,8 +28,8 @@ export type Group = (typeof teamGroups)[number];
 /* Source : « Titres employés.xlsx » (2026-09-07).
    L'ordre de ce tableau n'est pas celui de l'affichage : voir `displayTeam`.
    À VALIDER : « CPI » est laissé tel quel (candidat·e à la profession
-   d'ingénieur). Simon Gravel est en attente de portrait, donc pas encore
-   dans la grille. */
+   d'ingénieur). Simon Gravel et Sacha Tremblay (ajoutés 2026-12-18) :
+   titres pas encore fournis, la vignette n'affiche que le nom. */
 export const team: Member[] = [
   {
     firstName: "Marc-Olivier",
@@ -151,6 +152,19 @@ export const team: Member[] = [
     role: "Stagiaire en ingénierie",
     group: "Relève",
     photo: "/team/justin-vienneau.webp",
+  },
+
+  {
+    firstName: "Simon",
+    lastName: "Gravel",
+    /* Deux Simon, et pas de titre pour les distinguer : nom au complet. */
+    displayName: "Simon Gravel",
+    photo: "/team/simon-gravel.webp",
+  },
+  {
+    firstName: "Sacha",
+    lastName: "Tremblay",
+    photo: "/team/sacha-tremblay.webp",
   },
 
   {

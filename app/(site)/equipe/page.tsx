@@ -34,7 +34,7 @@ function MemberCard({ m }: { m: Member }) {
       {m.photo ? (
         <Image
           src={m.photo}
-          alt={`${memberKey(m)} — ${m.role}`}
+          alt={m.role ? `${memberKey(m)} — ${m.role}` : memberKey(m)}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
           /* Les fichiers sont déjà carrés et recadrés sur le visage à la
@@ -57,7 +57,9 @@ function MemberCard({ m }: { m: Member }) {
         <p className="font-display text-base font-medium leading-tight tracking-tight text-paper">
           {m.displayName ?? m.firstName}
         </p>
-        <p className="mt-0.5 text-xs leading-snug text-paper/75">{m.role}</p>
+        {m.role && (
+          <p className="mt-0.5 text-xs leading-snug text-paper/75">{m.role}</p>
+        )}
       </div>
     </div>
   );

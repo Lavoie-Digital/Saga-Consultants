@@ -206,7 +206,7 @@ export function employeesLd() {
       .map((m) => ({
         "@type": "Person",
         name: memberKey(m),
-        jobTitle: m.role,
+        ...(m.role && { jobTitle: m.role }),
         worksFor: { "@id": ORG_ID },
       })),
   };

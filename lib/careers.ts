@@ -20,7 +20,7 @@ export const careerReasons: CareerReason[] = [
     title: "Plus qu’un numéro",
     body: "Tu cherches à être autre chose qu’un numéro, ou un spécialiste relégué à un seul type de mandat ? Nous, on cherche des touche-à-tout, avec des opinions, des idées et une curiosité insatiable. Tu auras un vrai impact dans nos projets.",
     icon: Fingerprint,
-    image: "/bureau/poste-travail-2.webp",
+    image: "/bureau/poste-travail-casque.webp",
   },
   {
     title: "Des projets que tu verras sortir de terre",
